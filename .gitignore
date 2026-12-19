@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+._*
+
+# Local builds and archives
+.build/
+*.app/
+*.dSYM/
+*.backup/
+*.xcarchive/
+DerivedData/
+*.zip
+*.dmg
+
+# Developer settings and signing material
+xcuserdata/
+*.xcuserstate
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
