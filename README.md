@@ -1,3 +1,14 @@
+https://github.com/user-attachments/assets/16329504-f135-458d-9e89-9239e5622bb9
+
+<p align="center">20 秒动画演示 · <a href="https://github.com/Cartzeng/jarvis-skydive/releases/latest">下载 Mac 版</a></p>
+
+<details>
+<summary>Watch in English · 20-second animated demo</summary>
+
+https://github.com/user-attachments/assets/1df9341d-4a11-4531-ac79-7166a47c8da2
+
+</details>
+
 <p align="center">
   <img src="Resources/Jarvis.svg" width="120" height="120" alt="Jarvis 光球图标">
 </p>
